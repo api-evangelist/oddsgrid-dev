@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-OddsGrid is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://oddsgrid.dev/
+OddsGrid provides a football odds data API delivering pre‑match and live odds, market details, statistics and historical price information. Developers can access clean JSON feeds covering every league, with free test keys and paid plans starting at $20 per month, enabling integration of betting data into applications and services.
+
+**Areas:** Company · Football · Odds · API · Data
+
+## OddsGrid on APIs.io
+
+Everything profiled for OddsGrid is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/oddsgrid-dev/](https://apis.io/providers/oddsgrid-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [OddsGrid Account API](https://apis.io/apis/oddsgrid-dev/oddsgrid-dev-account-api/) — Plan and usage of your key.
+- [OddsGrid Core API](https://apis.io/apis/oddsgrid-dev/oddsgrid-dev-core-api/) — Sports, leagues and fixtures. All plans.
+- [OddsGrid Football database API](https://apis.io/apis/oddsgrid-dev/oddsgrid-dev-football-database-api/) — Results, statistics, lineups, tables, players. Odds + Stats plan.
+- [OddsGrid Multi-bookmaker odds API](https://apis.io/apis/oddsgrid-dev/oddsgrid-dev-multi-bookmaker-odds-api/) — Odds history of several bookmakers and best-price comparison. Odds + Stats plan.
+- [OddsGrid Odds API](https://apis.io/apis/oddsgrid-dev/oddsgrid-dev-odds-api/) — Pre-match and live odds. All plans.
+- [OddsGrid Odds history API](https://apis.io/apis/oddsgrid-dev/oddsgrid-dev-odds-history-api/) — Closing odds, price history and the permanent archive. Paid plans.
+- [OddsGrid Public API](https://apis.io/apis/oddsgrid-dev/oddsgrid-dev-public-api/) — No API key needed.
+- [OddsGrid Statistics API](https://apis.io/apis/oddsgrid-dev/oddsgrid-dev-statistics-api/) — Computed match statistics. Odds + Stats plan.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [OddsGrid Agentic Access](https://apis.io/agentic-access/oddsgrid-dev/oddsgrid-dev-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [AnyResponse](https://apis.io/schemas/oddsgrid-dev/oddsgrid-dev-any-response/)
+- [ListResponse](https://apis.io/schemas/oddsgrid-dev/oddsgrid-dev-list-response/)
+- [ObjectResponse](https://apis.io/schemas/oddsgrid-dev/oddsgrid-dev-object-response/)
+- [Status](https://apis.io/schemas/oddsgrid-dev/oddsgrid-dev-status/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Oddsgrid Dev Context](https://apis.io/jsonld/oddsgrid-dev/oddsgrid-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [OddsGrid API Rules](https://apis.io/rules/oddsgrid-dev/oddsgrid-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [OddsGrid Authentication](https://apis.io/security/oddsgrid-dev/oddsgrid-dev-authentication/)
+- [OddsGrid Domain Security](https://apis.io/security/oddsgrid-dev/oddsgrid-dev-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://oddsgrid.dev/)
+- [Documentation](https://oddsgrid.dev/docs/)
+- [API reference](https://oddsgrid.dev/llms.txt)
+- [Terms of service](https://oddsgrid.dev/terms/)
+- [Privacy policy](https://oddsgrid.dev/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 42.8** — developing · rubric 0.27.0 · scored 2026-12-21
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 61.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 21.1 |
+
+**Agent readiness 37.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/oddsgrid-dev/](https://apis.io/providers/oddsgrid-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for OddsGrid: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/oddsgrid-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
